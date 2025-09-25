@@ -77,7 +77,7 @@
                             }
                             else
                             {
-                                Console.WriteLine("Insufficient balance.");
+                                Console.WriteLine("Invalid amount");
                             }
                         }
                         else
