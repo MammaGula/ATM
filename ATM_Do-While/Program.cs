@@ -34,7 +34,7 @@
 
             if (!loggedIn)
             {
-                Console.WriteLine("Too many incorrect attempts. Program terminated.");
+                Console.WriteLine("Too many incorrect attempts. Ending Program...");
                 return;
             }
 
